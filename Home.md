@@ -34,7 +34,7 @@ The classes in the project:
 
 
 
-![image](https://user-images.githubusercontent.com/46107190/72640872-77125800-3971-11ea-9b4a-48fbd5c66a02.png)
+![image](https://user-images.githubusercontent.com/46107190/72919200-bbc23880-3d4f-11ea-8bc3-f88696e3c0d3.png)
 
 
 Have a fun game!!!
